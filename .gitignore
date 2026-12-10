@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# User data (never commit uploaded PDFs or built indexes)
+data/uploads/*
+!data/uploads/.gitkeep
+vectorstore/*
+!vectorstore/.gitkeep
+
+# Editor / OS files
+.vscode/
+.DS_Store

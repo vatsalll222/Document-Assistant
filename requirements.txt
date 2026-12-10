@@ -1,0 +1,13 @@
+# Core app
+streamlit>=1.40,<2.0
+
+# LangChain 0.3 family (these versions are designed to work together)
+langchain-core>=0.3,<0.4
+langchain-community>=0.3,<0.4
+langchain-ollama>=0.2,<0.4
+langchain-text-splitters>=0.3,<0.4
+
+# Vector database and PDF reading
+faiss-cpu>=1.8
+pypdf>=4.0
+numpy>=1.26
